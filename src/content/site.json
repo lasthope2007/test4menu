@@ -1,0 +1,127 @@
+{
+  "name": "TERRACE 11",
+  "tagline": "Above the City. Beyond Ordinary.",
+  "logo": "",
+  "description": "A calm rooftop café on the eleventh floor — specialty coffee, slow breakfasts and sunset dinners above the city skyline.",
+  "language": "en",
+  "direction": "ltr",
+  "currency": "AED",
+  "address": "Level 11, The Meridian Tower, 214 Skyline Avenue, Dubai, UAE",
+  "phone": "+971 4 555 0111",
+  "phoneLink": "+97145550111",
+  "instagram": "https://www.instagram.com/terrace11cafe",
+  "instagramHandle": "@terrace11cafe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=The+Meridian+Tower+Dubai",
+  "openingHours": [
+    {
+      "days": "Monday — Thursday",
+      "hours": "08:00 — 23:00"
+    },
+    {
+      "days": "Friday — Saturday",
+      "hours": "08:00 — 00:30"
+    },
+    {
+      "days": "Sunday",
+      "hours": "09:00 — 23:00"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Rooftop Café · Level 11",
+    "title": "Above the City.",
+    "titleAccent": "Beyond Ordinary.",
+    "text": "Specialty coffee at golden hour, slow breakfasts in the morning light and long dinners under the open sky. Eleven floors up, the city feels quieter.",
+    "image": "sections/hero-rooftop-evening.webp",
+    "hoursNote": "Open daily · 08:00 — 23:00",
+    "ctaLabel": "Explore the Menu",
+    "ctaTarget": "#menu",
+    "secondaryLabel": "Visit Us",
+    "secondaryTarget": "#visit"
+  },
+  "highlights": [
+    "11th Floor Skyline Terrace",
+    "Specialty Coffee · Roasted Weekly",
+    "Sunset Service Daily",
+    "Walk-ins Welcome"
+  ],
+  "intro": {
+    "eyebrow": "Our Story",
+    "title": "A quiet corner eleven floors above the noise.",
+    "lead": "TERRACE 11 was built for the hour when the city slows down. Warm stone, olive trees, long shadows and a menu that follows the day from first pour to last plate.",
+    "text": "Our kitchen cooks in a simple, seasonal way — bright breakfasts, generous mains and desserts made fresh every morning. Behind the bar, our roasters pull single-origin espresso and slow pour-overs with the same care we give every table.",
+    "imageMain": "sections/story-garden-terrace.webp",
+    "imageDetail": "sections/story-cafe-detail.webp",
+    "imageAlt": "Olive trees and linen-covered tables on the TERRACE 11 rooftop",
+    "imageDetailAlt": "Café table with plants and warm natural light",
+    "signature": "The Terrace 11 Team",
+    "stats": [
+      {
+        "value": "11F",
+        "label": "Open-air terrace"
+      },
+      {
+        "value": "40+",
+        "label": "Dishes and brews"
+      },
+      {
+        "value": "2019",
+        "label": "Serving the city"
+      }
+    ]
+  },
+  "menu": {
+    "eyebrow": "The Menu",
+    "title": "Crafted slowly. Served with intention.",
+    "note": "Prices are in AED and include all taxes. Our kitchen handles nuts, gluten and dairy — please tell us about any allergy before you order.",
+    "allLabel": "All",
+    "unavailableLabel": "Unavailable today",
+    "emptyLabel": "No items are available in this category right now. Please check again soon."
+  },
+  "signature": {
+    "eyebrow": "Signature Selection",
+    "title": "A short list of favourites, made to be remembered.",
+    "text": "Five plates and pours that tell the story of TERRACE 11 — chosen by our team and loved by regulars."
+  },
+  "experience": {
+    "eyebrow": "The Rooftop",
+    "title": "Sunset is the house special.",
+    "text": "Our terrace looks across the whole skyline. Come for a quiet morning coffee under the pergola, stay for golden hour, and let the evening stretch on as the city lights come up around you.",
+    "features": [
+      "320° open skyline terrace",
+      "Fire-side lounge for cooler evenings",
+      "Vinyl evenings, every Friday and Saturday",
+      "Tables for two to twelve guests"
+    ],
+    "ctaLabel": "Follow the evenings on Instagram",
+    "imageMain": "sections/rooftop-guests-terrace.webp",
+    "imageMainAlt": "Guests talking on the rooftop terrace under warm string lights",
+    "imageSecondary": "sections/rooftop-interior-night.webp",
+    "imageSecondaryAlt": "Evening light inside the TERRACE 11 dining room",
+    "imageTall": "sections/rooftop-city-dusk.webp",
+    "imageTallAlt": "City buildings at dusk seen from the rooftop",
+    "imageWide": "sections/rooftop-skyline-sunset.webp",
+    "imageWideAlt": "City skyline glowing at sunset",
+    "wideCaption": "Golden hour from the terrace · open daily until late"
+  },
+  "visit": {
+    "eyebrow": "Visit Us",
+    "title": "Find us on the eleventh floor.",
+    "note": "Take the dedicated terrace lift in the main lobby. Smart-casual dress after 18:00. Walk-ins are always welcome; groups of six or more can call ahead.",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "hoursLabel": "Opening Hours",
+    "hoursNote": "The kitchen closes 30 minutes before the terrace.",
+    "mapLabel": "Open in Google Maps",
+    "callLabel": "Call the café",
+    "instagramLabel": "View Instagram"
+  },
+  "footer": {
+    "tagline": "Specialty coffee, seasonal food and long evenings above the city.",
+    "exploreLabel": "Explore",
+    "visitLabel": "Visit",
+    "hoursLabel": "Hours",
+    "followLabel": "Follow",
+    "copyright": "TERRACE 11 Rooftop Café. All rights reserved.",
+    "note": "Prices in AED · Subject to change without notice"
+  }
+}

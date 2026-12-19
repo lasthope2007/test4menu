@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "id": "specialty-coffee",
+      "name": "Specialty Coffee",
+      "tagline": "Single-origin beans, roasted weekly and brewed to order.",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "espresso-hot",
+      "name": "Espresso & Hot Drinks",
+      "tagline": "Short, strong and warm — the bar classics.",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "iced-coffee",
+      "name": "Iced Coffee",
+      "tagline": "Slow-steeped, served over clear ice.",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "signature-drinks",
+      "name": "Signature Drinks",
+      "tagline": "House creations made for the terrace.",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "tagline": "Morning plates served until 13:00.",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "main-dishes",
+      "name": "Main Dishes",
+      "tagline": "Generous plates from the open kitchen.",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "light-meals",
+      "name": "Light Meals",
+      "tagline": "Salads, sandwiches and bowls for the midday table.",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "tagline": "Sweet endings from our pastry bench.",
+      "visible": true,
+      "order": 8
+    },
+    {
+      "id": "cakes-pastries",
+      "name": "Cakes & Pastries",
+      "tagline": "Baked fresh every morning.",
+      "visible": true,
+      "order": 9
+    }
+  ]
+}

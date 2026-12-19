@@ -1,0 +1,398 @@
+# Pages CMS configuration for TERRACE 11
+# Connect at https://app.pagescms.org — see README.md for setup steps.
+#
+# Every change made in Pages CMS is committed to this repository.
+# The GitHub Actions workflow (.github/workflows/deploy.yml) then rebuilds
+# and publishes the site to GitHub Pages automatically.
+
+media:
+  input: public/images
+  output: /images
+  categories:
+    - products
+    - sections
+
+content:
+  # ------------------------------------------------------------------------
+  # Restaurant settings
+  # ------------------------------------------------------------------------
+  - name: settings
+    label: Restaurant Settings
+    type: file
+    path: src/content/site.json
+    fields:
+      - name: name
+        label: Café name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: logo
+        label: Logo image (leave empty to use the text wordmark)
+        type: image
+      - name: description
+        label: Short description (SEO + social)
+        type: text
+      - name: language
+        label: Language code (for example en, fa, ar)
+        type: string
+        default: en
+      - name: direction
+        label: Text direction
+        type: select
+        default: ltr
+        options:
+          values:
+            - ltr
+            - rtl
+      - name: currency
+        label: Currency symbol or code (for example AED)
+        type: string
+        default: AED
+
+      - name: address
+        label: Address
+        type: text
+      - name: phone
+        label: Phone number (as shown)
+        type: string
+      - name: phoneLink
+        label: Phone number for phone links (digits and + only)
+        type: string
+      - name: instagram
+        label: Instagram URL
+        type: string
+      - name: instagramHandle
+        label: Instagram handle (as shown)
+        type: string
+      - name: mapUrl
+        label: Google Maps URL
+        type: string
+
+      - name: openingHours
+        label: Opening hours
+        type: object
+        list: true
+        fields:
+          - name: days
+            label: Days
+            type: string
+          - name: hours
+            label: Hours
+            type: string
+
+      - name: hero
+        label: Hero section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label above the title
+            type: string
+          - name: title
+            label: Headline (first line)
+            type: string
+          - name: titleAccent
+            label: Headline accent (second line, italic)
+            type: string
+          - name: text
+            label: Short brand description
+            type: text
+          - name: image
+            label: Hero image
+            type: image
+          - name: hoursNote
+            label: Opening hours line
+            type: string
+          - name: ctaLabel
+            label: Primary button label
+            type: string
+          - name: ctaTarget
+            label: Primary button link (for example #menu)
+            type: string
+          - name: secondaryLabel
+            label: Secondary button label
+            type: string
+          - name: secondaryTarget
+            label: Secondary button link (for example #visit)
+            type: string
+
+      - name: highlights
+        label: Highlights strip (short facts under the hero)
+        type: string
+        list: true
+
+      - name: intro
+        label: Café introduction
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label
+            type: string
+          - name: title
+            label: Heading
+            type: string
+          - name: lead
+            label: Lead paragraph
+            type: text
+          - name: text
+            label: Second paragraph
+            type: text
+          - name: imageMain
+            label: Main image
+            type: image
+          - name: imageDetail
+            label: Overlapping detail image
+            type: image
+          - name: imageAlt
+            label: Main image alt text
+            type: string
+          - name: imageDetailAlt
+            label: Detail image alt text
+            type: string
+          - name: signature
+            label: Signature line
+            type: string
+          - name: stats
+            label: Key numbers
+            type: object
+            list: true
+            fields:
+              - name: value
+                label: Value (for example 11F)
+                type: string
+              - name: label
+                label: Label
+                type: string
+
+      - name: menu
+        label: Menu section texts
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label
+            type: string
+          - name: title
+            label: Heading
+            type: string
+          - name: note
+            label: Note (taxes, allergies)
+            type: text
+          - name: allLabel
+            label: Label of the "all categories" tab
+            type: string
+          - name: unavailableLabel
+            label: Label for unavailable products
+            type: string
+          - name: emptyLabel
+            label: Message when a category is empty
+            type: string
+
+      - name: signature
+        label: Signature selection heading
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label
+            type: string
+          - name: title
+            label: Heading
+            type: string
+          - name: text
+            label: Description
+            type: text
+
+      - name: experience
+        label: Rooftop experience
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label
+            type: string
+          - name: title
+            label: Heading
+            type: string
+          - name: text
+            label: Description
+            type: text
+          - name: features
+            label: Feature list
+            type: string
+            list: true
+          - name: ctaLabel
+            label: Button label (links to Instagram)
+            type: string
+          - name: imageMain
+            label: Main tall image
+            type: image
+          - name: imageMainAlt
+            label: Main image alt text
+            type: string
+          - name: imageSecondary
+            label: Secondary image
+            type: image
+          - name: imageSecondaryAlt
+            label: Secondary image alt text
+            type: string
+          - name: imageTall
+            label: Small portrait image
+            type: image
+          - name: imageTallAlt
+            label: Small portrait alt text
+            type: string
+          - name: imageWide
+            label: Wide skyline image
+            type: image
+          - name: imageWideAlt
+            label: Wide image alt text
+            type: string
+          - name: wideCaption
+            label: Wide image caption
+            type: string
+
+      - name: visit
+        label: Visit section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label
+            type: string
+          - name: title
+            label: Heading
+            type: string
+          - name: note
+            label: Visitor note
+            type: text
+          - name: addressLabel
+            label: Address label
+            type: string
+          - name: phoneLabel
+            label: Phone label
+            type: string
+          - name: hoursLabel
+            label: Hours label
+            type: string
+          - name: hoursNote
+            label: Hours note
+            type: string
+          - name: mapLabel
+            label: Map button label
+            type: string
+          - name: callLabel
+            label: Call button label
+            type: string
+          - name: instagramLabel
+            label: Instagram button label
+            type: string
+
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - name: tagline
+            label: Tagline
+            type: text
+          - name: exploreLabel
+            label: Explore column label
+            type: string
+          - name: visitLabel
+            label: Visit column label
+            type: string
+          - name: hoursLabel
+            label: Hours column label
+            type: string
+          - name: followLabel
+            label: Follow column label
+            type: string
+          - name: copyright
+            label: Copyright line (year is added automatically)
+            type: string
+          - name: note
+            label: Small note
+            type: string
+
+  # ------------------------------------------------------------------------
+  # Menu categories
+  # ------------------------------------------------------------------------
+  - name: categories
+    label: Menu Categories
+    type: file
+    path: src/content/categories.json
+    fields:
+      - name: categories
+        label: Categories (drag to reorder)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID (lowercase letters and dashes, unique — used to link products)
+            type: string
+            required: true
+          - name: name
+            label: Category name
+            type: string
+            required: true
+          - name: tagline
+            label: Short tagline
+            type: string
+          - name: visible
+            label: Visible on the menu
+            type: boolean
+            default: true
+          - name: order
+            label: Display order (lower numbers first)
+            type: number
+            default: 1
+
+  # ------------------------------------------------------------------------
+  # Products
+  # ------------------------------------------------------------------------
+  - name: products
+    label: Products
+    type: file
+    path: src/content/products.json
+    fields:
+      - name: products
+        label: Products
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID (unique, lowercase letters and dashes)
+            type: string
+            required: true
+          - name: name
+            label: Product name
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: text
+          - name: price
+            label: Price (number only — currency comes from settings)
+            type: number
+            required: true
+          - name: image
+            label: Image
+            type: image
+            required: true
+          - name: category
+            label: Category ID
+            type: string
+            required: true
+            pattern: '^[a-z0-9-]+$'
+          - name: available
+            label: Available today
+            type: boolean
+            default: true
+          - name: featured
+            label: Featured in Signature Selection
+            type: boolean
+            default: false
+          - name: badge
+            label: Optional badge (for example New, Signature)
+            type: string
+          - name: order
+            label: Display order inside its category (lower numbers first)
+            type: number
+            default: 1
